@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Judul Halaman-->
+    <title>Lamborgini</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link href="tooplate-nexus-brew.css" rel="stylesheet">
+</head>
+
+
+<body>
+    <!-- Animasi statistik -->
+    <div class="static-pattern"></div>
+    <div class="hex-pattern"></div>
+    
+    <!-- Anminasi Pada Latar belakang -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+    </div>
+    
+    <!-- Membuat Grid overlay -->
+    <div class="grid-overlay"></div>
+
+    <!-- Membuat NavigasiBar -->
+    <nav>
+        <div class="nav-container">
+           
+            <div class="logo"> <img src="images/logo1.png" class="gambarlogo"> LAMBORGHINI</div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#ourcar" class="nav-link">Our car</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Membuat Section Home -->
+    <section id="home">
+        <h1 class="hero-title">LAMBORGHINI</h1>
+        <p class="hero-subtitle">Welcome to our showroom</p>
+        <div class="hero-buttons">
+            <a href="#ourcar" class="cta-button">Explore our car </a>
+            <a href="#contact" class="cta-button cta-secondary">Reach Us!</a>
+        </div>
+    </section>
+
+    <!-- Mambuat Section About US -->
+    <section id="about">
+        <h2 class="glitch">ABOUT US</h2>
+        <div class="specialty-grid">
+            <div class="specialty-card">
+                <div class="specialty-badge">Profile</div>
+                <div class="specialty-icon">⚡</div>
+                <p>Lamborghini atau Automobili Lamborghini S.p.A. adalah perusahaan mobil super mewah asal Italia yang dikenal karena desain tajam, agresif, dan performa tinggi. <br><br>Kantor pusatnya berada di Sant’Agata Bolognese, Italia, dan perusahaan ini memproduksi supercar, sportcar, serta SUV kelas premium. Saat ini Lamborghini dimiliki oleh Audi, bagian dari Volkswagen Group.<br><br> Mobil-mobil Lamborghini terkenal menggunakan mesin besar seperti V10 dan V12, dipadukan dengan teknologi aerodinamis modern. Desainnya terinspirasi dari pesawat tempur dan bentuk hewan liar, sehingga tampil sangat futuristik dan kuat. Ciri khas lainnya adalah pintu gunting (scissor door) pada beberapa model, seperti Aventador dan Countach. Lamborghini juga dikenal memproduksi mobil secara terbatas untuk menjaga eksklusivitas. Model populernya meliputi Aventador, Huracán, Urus, dan Revuelto. Dengan kombinasi performa, inovasi, dan desain unik, Lamborghini menjadi salah satu merek supercar paling terkenal dan prestisius di dunia.
+                </p>
+            </div>
+            <div class="specialty-card">
+                <div class="specialty-badge">History</div>
+                <div class="specialty-icon">🧬</div>
+                <p>Lamborghini didirikan pada tahun 1963 oleh Ferruccio Lamborghini, seorang pengusaha sukses yang awalnya memproduksi traktor melalui Lamborghini Trattori. Kisah berdirinya sangat terkenal: Ferruccio kecewa dengan mobil miliknya dari Ferrari, lalu disindir oleh Enzo Ferrari. Dari rasa tersinggung itulah ia bertekad membuat mobil sport tandingan yang lebih baik.<br><br> Mobil pertama Lamborghini, 350 GT, dirilis tahun 1964 dan langsung mendapat sambutan positif. <br><br>Namun, puncak awal kejayaan datang dengan Miura (1966), mobil bermesin tengah yang dianggap sebagai supercar revolusioner pada zamannya. Meskipun begitu, Lamborghini sempat mengalami krisis pada 1970–1980-an, hingga berpindah kepemilikan. Namun model Countach tetap membuat merek ini terkenal di dunia otomotif.
+                <br>Pada tahun 1998, Lamborghini diambil alih oleh Audi, yang membawa teknologi baru dan membuat kualitas produksi meningkat drastis. Era modern menghadirkan mobil-mobil seperti Murciélago, Gallardo, Aventador, dan Huracán. Lamborghini kemudian memasuki pasar SUV lewat Urus, yang menjadi model paling sukses secara penjualan. Pada 2023, mereka memperkenalkan Revuelto, supercar V12 hybrid pertama, menandai langkah besar menuju masa depan teknologi performa tinggi sekaligus lebih ramah lingkungan.</p>
+        </div>
+        </div>
+    </section>
+
+    <!-- Membuat Section Our Car-->
+    <section id="ourcar">
+        <h2 class="glitch">Our Car</h2>
+        
+        <div class="about-tabs">
+            <button class="tab-button active" onclick="showTab('story')">Lamborghini Sian</button>
+            <button class="tab-button" onclick="showTab('mission')">Lamborgni Revuelto</button>
+            <button class="tab-button" onclick="showTab('technology')">Lamborghini Aventador</button>
+        </div>
+        
+        <div id="story" class="tab-content active">
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Lamborghini Sian</h3>
+                    <p>Lamborghini Sian adalah supercar hybrid pertama merek ini dengan sistem supercapacitor. 
+                    <br>Nama "Sian" berarti "petir" dalam bahasa Bologna, mencerminkan kecepatannya yang melebihi 355 km/jam dan akselerasi 0-100 km/jam < 2,8 detik. 
+                    <br><br>Ditenagai mesin V12 6,5 liter dan motor listrik, total tenaganya mencapai 819 hp. Desainnya terinspirasi Countach dengan garis tajam dan bodi serat karbon, sedangkan interior menggabungkan kerajinan Italia mewah dan teknologi canggih. Hanya diproduksi 63 unit (menghormati tahun berdirinya Lamborghini, 1963) dan semua sudah terjual.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/Lambo Sian.jpg" alt="">
+                </div>
+            </div>
+        </div>
+        
+        <div id="mission" class="tab-content">
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Lamborghini Revuelto</h3>
+                    <p>Lamborghini Sian adalah supercar hybrid pertama merek ini dengan sistem supercapacitor. 
+                    <br>Nama "Sian" berarti "petir" dalam bahasa Bologna, mencerminkan kecepatannya yang melebihi 355 km/jam dan akselerasi 0-100 km/jam < 2,8 detik.
+                    <br><br>Ditenagai mesin V12 6,5 liter dan motor listrik, total tenaganya mencapai 819 hp. Desainnya terinspirasi Countach dengan garis tajam dan bodi serat karbon, sedangkan interior menggabungkan kerajinan Italia mewah dan teknologi canggih. Hanya diproduksi 63 unit (menghormati tahun berdirinya Lamborghini, 1963) dan semua sudah terjual.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/Lambo Revuelto.jpg" alt="">
+                </div>
+            </div>
+        </div>
+        
+        <div id="technology" class="tab-content">
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Lamborghini Aventador</h3>
+                    <p>Lamborghini Aventador adalah supercar bendera merek ini sebelum digantikan Revuelto. 
+                    <br>Nama "Aventador" diambil dari kuda pacu legendaris Spanyol, mencerminkan keberanian dan kekuatannya.
+                    <br><br>Ditenagai mesin V12 6,5 liter naturally aspirated, tenaga maksimal mencapai 780 cv pada varian Ultimae. Akselerasi 0-100 km/jam hanya 2,8 detik dan kecepatan maksimal 355 km/jam. Desainnya agresif dengan garis tajam dan pintu gunting, interior menggabungkan kerajinan Italia mewah dan teknologi canggih. Diproduksi dari 2011 hingga 2022, menjadi legenda di dunia supercar.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/Lambo Aventador.jpg" alt="Coffee Technology">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="glitch">CONTACT</h2>
+        <div class="contact-container">
+            <div class="contact-form">
+                <form onsubmit="event.preventDefault(); alert('Message sent to the matrix!');">
+                    <div class="form-group">
+                        <label for="name">Neural ID</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Digital Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Transmission</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send to Matrix</button>
+                </form>
+            </div>
+            
+            <div class="contact-info">
+                <h3>Connect With Us</h3>
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-text">
+                        <strong>Location</strong><br>
+                        Menara Tendean, Mten jl.Kapten Tendean No.20C GF 5 <br>
+                        Kuningan Bar,Kec.Mampang prpt. Kota jakarta Selatan
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <div class="info-text">
+                        <strong>Phone</strong><br>
+                        +6289999999999
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div class="info-text">
+                        <strong>Email</strong><br>
+                        hello@Lamborghini.syaqi.com
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">🕐</div>
+                    <div class="info-text">
+                        <strong>Hours</strong><br>
+                        Mon-Fri: 9:00 AM - 11:00 PM<br>
+                        Sat-Sun: 8:00 AM - 12:00 AM
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link">fb</a>
+                    <a href="#" class="social-link">t</a>
+                    <a href="#" class="social-link">ig</a>
+                    <a href="#" class="social-link">g</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="#careers">Careers</a>
+            </div>
+            <div class="copyright">
+            © 2025 lamborghini Showroom. Jakarta
+            </div>
+        </div>
+    </footer>
+<script src="tooplate-nexus-scripts.js"></script>
+</body>
+</html>
